@@ -3,7 +3,7 @@
 ### 1. Introduction
 Music streaming platforms generate millions of new songs every year, making it challenging for record labels to decide which songs to promote. Given the high costs of marketing, labels need data-driven insights to identify potential hits before investing in promotions.
 
-The goal of this project is to predict a song’s popularity using machine learning models, allowing record labels to focus their efforts on high-potential tracks. Our dataset consists of 300,000 songs (2000-2023) with 21 features, analyzing audio, artist, and track characteristics to determine their impact on popularity.
+The goal of this project is to predict a song’s popularity using machine learning models, allowing record labels to focus their efforts on high-potential tracks. Our dataset consists of 1M songs (2000-2023) with 21 features, analyzing audio, artist, and track characteristics to determine their impact on popularity.
 
 #### Key Questions Addressed:
 - Can we predict a song’s popularity before its release?
